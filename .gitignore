@@ -1,0 +1,10 @@
+build/bin
+bin
+.task
+.wails
+node_modules
+frontend/dist
+graphify-out
+
+*.kdbx
+.DS_Store
